@@ -82,7 +82,7 @@ Due to a current issue with the config system, you will need to close the bot pr
 
 To run the bot, you can either use the command line or run it as an application.
 
-### Using the command line to run the bot
+### Running the bot from the command line
 
 Open the command line in the folder of the bot program. If you do not know how to do this, there are probably many tutorials on this for your operating system online. For Windows 10 users, you can hold left shift and right click in the folder, then click "open command prompt here" or "open in powershell," depending on what pops up in the menu.
 
