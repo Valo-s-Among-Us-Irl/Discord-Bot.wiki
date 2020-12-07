@@ -2,7 +2,7 @@ To use this project, you will need to set up and run a discord bot from your com
 
 ***
 
-## Step 1: Create the bot account
+## Step 1/4: Create the bot account
 
 Go to the [discord developers website](https://discord.com/developers/)
 
@@ -40,7 +40,7 @@ Congrats, you have created the bot account! If you are progressing immediately o
 
 ***
 
-## Step 2: Set up the bot program.
+## Step 2/4: Set up the bot program.
 
 Firstly, you will need to make sure you have java installed on your computer. There are many tutorials on how to do this online.
 
@@ -67,3 +67,38 @@ Here is an example properties file, with the bot token blurred out. This should 
 ![](https://cdn.discordapp.com/attachments/678553307840774151/785415283703152671/unknown.png)
 
 You have now completed the bot setup stage 🙂
+
+***
+
+## Stage 3/4: QR Codes
+
+An important part of the game is the real life interaction, and this is done with QR codes. If you plan on using the default tasks, download and print out one-sided the QR codes provided in [this word file](https://github.com/Valo-s-Among-Us-Irl/valo-s-among-us-irl.github.io/blob/master/Default_Tasks.docx). Otherwise, you will need to generate QR codes for yourself (a future tutorial will go over how to do this). Once the QR codes are printed out, cut the printed paper so that each task is on a separate piece of paper.
+
+## Stage 4/4: Running the bot.
+
+This final stage should be quite simple, now that all the set-up is complete.
+
+Due to a current issue with the config system, you will need to close the bot program after the first startup has generated the configuration file, as the first running session will not work (and any subsequent runs require that the first run has generated the full configuration file). This should be fixed in a future version.
+
+To run the bot, you can either use the command line or run it as an application.
+
+### Using the command line to run the bot
+
+Open the command line in the folder of the bot program. If you do not know how to do this, there are probably many tutorials on this for your operating system online. For Windows 10 users, you can hold left shift and right click in the folder, then click "open command prompt here" or "open in powershell," depending on what pops up in the menu.
+
+In the command line, enter the command `java -jar (jar file name)`. E.g. for version 1.0.3 of the program, the command will be `java -jar amongusirl-1.0.3.jar`.
+
+If this does not work, make sure the java command is configured properly. There are many tutorials on how to fix the java command not working online if this happens to you. Otherwise, on some operating systems you can run the bot as an application.
+
+To stop the bot, open the command line it is running in and hold Ctrl+C for a few seconds.
+
+### Running the bot as an application.
+
+Double click the jar file. That's all you need to start the program.
+
+The bot program does not have a GUI interface, so you may need to use "Task Manager" (or the equivalent on your operating system) to stop the program. You may need to click "more details" and scroll down if it is running in the background. It will appear as java running (since it is running through the java application).
+
+
+***
+
+Once this is done, the bot should work properly! Enter the command `a.new <number of impostors>` (e.g. `a.new 1`) in a channel the bot has access to to start a new game session, and then enter the command `a.start` to start the session. Only one session can run at a time per each bot account (unless you are running the program twice on the same bot account, which will cause problems). Also remember that only the bot master can use these commands.
