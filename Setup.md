@@ -5,9 +5,11 @@ To use this project, you will need to set up and run a discord bot from your com
 Go to the [discord developers website](https://discord.com/developers/)
 
 You will be greeted with a page like this.
+
 ![](https://cdn.discordapp.com/attachments/678553307840774151/785405660929589248/discorddeveloeprs.png)
 
 Click "New Application," and enter the name of your discord bot.
+
 ![](https://cdn.discordapp.com/attachments/678553307840774151/785405896762589204/unknown.png)
 
 You should then enter a screen similar to this. Here you can customise the description and details of the application. This is not where the bot itself is customised, this happens next:
